@@ -1,0 +1,72 @@
+#!/usr/bin/env bash
+# SessionStart hook for Vero plugin
+
+set -euo pipefail
+
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+PLUGIN_ROOT="$(cd "${SCRIPT_DIR}/.." && pwd)"
+
+is_antigravity=false
+if [ -n "${PLUGIN_ROOT:-}" ] && [ -z "${CLAUDE_PLUGIN_ROOT:-}" ] && [ -z "${ZCODE_PLUGIN_ROOT:-}" ] && [ -z "${CURSOR_PLUGIN_ROOT:-}" ] && [ -z "${COPILOT_CLI:-}" ]; then
+    is_antigravity=true
+fi
+
+agy_project_dir=""
+if [ "$is_antigravity" = true ] && [ ! -t 0 ]; then
+    stdin_payload="$(cat)"
+    if [ -n "$stdin_payload" ]; then
+        if command -v python3 >/dev/null 2>&1; then
+            agy_project_dir="$(printf '%s' "$stdin_payload" | python3 -c '
+import json, sys
+try:
+    data = json.load(sys.stdin)
+    cwd = data.get("cwd") or ""
+    if not cwd:
+        wps = data.get("workspacePaths") or []
+        if isinstance(wps, list) and wps:
+            cwd = wps[0] or ""
+    sys.stdout.write(cwd)
+except Exception:
+    pass
+' 2>/dev/null || true)"
+        else
+            agy_project_dir="$(printf '%s' "$stdin_payload" | sed -n 's/.*"cwd"[[:space:]]*:[[:space:]]*"\([^"]*\)".*/\1/p' | head -n 1)"
+        fi
+    fi
+fi
+
+project_dir="${CLAUDE_PROJECT_DIR:-${ZCODE_PROJECT_DIR:-${agy_project_dir:-$PWD}}}"
+
+if [ -d "${project_dir}/.vero" ]; then
+    using_vero_content="$(cat "${PLUGIN_ROOT}/skills/using-vero/SKILL.md")"
+    entry_context="This is a Vero writing workspace. The Vero entry skill is loaded below. Enter a writing flow only when requested or when continuing an existing article. Writing stages proceed through their confirmation gates, with the human owning perspective, lived experience, and voice. Method skills can be used independently and end within the requested scope. Load skills from ${PLUGIN_ROOT}/skills/ with the host skill tool or file reader.
+
+${using_vero_content}"
+else
+    entry_context="Vero is available: for structured writing workflows load ${PLUGIN_ROOT}/skills/using-vero/SKILL.md first. Method skills (dispatching-subagents, fact-checking, voice-cleanup, editorial-review, anti-slop-scan) can also be used independently without starting a full writing flow."
+fi
+
+escape_for_json() {
+    local s="$1"
+    s="${s//\\/\\\\}"
+    s="${s//\"/\\\"}"
+    s="${s//$'\n'/\\n}"
+    s="${s//$'\r'/\\r}"
+    s="${s//$'\t'/\\t}"
+    printf '%s' "$s"
+}
+
+using_vero_escaped=$(escape_for_json "$entry_context")
+session_context="${using_vero_escaped}"
+
+if [ -n "${CURSOR_PLUGIN_ROOT:-}" ]; then
+  printf '{\n  "additional_context": "%s"\n}\n' "$session_context"
+elif { [ -n "${CLAUDE_PLUGIN_ROOT:-}" ] || [ -n "${ZCODE_PLUGIN_ROOT:-}" ]; } && [ -z "${COPILOT_CLI:-}" ]; then
+  printf '{\n  "hookSpecificOutput": {\n    "hookEventName": "SessionStart",\n    "additionalContext": "%s"\n  }\n}\n' "$session_context"
+elif [ "$is_antigravity" = true ]; then
+  printf '{\n  "injectSteps": [\n    {\n      "systemMessage": {\n        "systemMessage": "%s"\n      }\n    }\n  ]\n}\n' "$session_context"
+else
+  printf '{\n  "additionalContext": "%s"\n}\n' "$session_context"
+fi
+
+exit 0

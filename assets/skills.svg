@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 478" width="960" height="478">
+  <!-- Canvas -->
+  <rect x="0" y="0" width="960" height="478" rx="14" fill="#F7F5EE"/>
+  <rect x="0.75" y="0.75" width="958.5" height="476.5" rx="13.5" fill="none" stroke="#E2DDD2" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="40" y="42" font-family="'SF Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#214E78">SKILLS ARCHITECTURE</text>
+  <text x="40" y="68" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="20" font-weight="600" fill="#1F1E1B">Vero 技能全景：主流程阶段与可单用的独立方法</text>
+
+  <!-- Top Row: Entry + Rewriting -->
+  <g transform="translate(40, 92)">
+    <rect width="430" height="68" rx="10" fill="#FFFFFF" stroke="#DDD8CC" stroke-width="1.2"/>
+    <text x="20" y="28" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="14.5" font-weight="600" fill="#1F1E1B">入口 · 约定阶段顺序、目录与底线</text>
+    <text x="20" y="50" font-family="'SF Mono', Menlo, monospace" font-size="11.5" fill="#214E78">using-vero</text>
+  </g>
+  <g transform="translate(490, 92)">
+    <rect width="430" height="68" rx="10" fill="#FFFFFF" stroke="#DDD8CC" stroke-width="1.2"/>
+    <text x="20" y="28" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="14.5" font-weight="600" fill="#1F1E1B">按需重构 · 从受影响的最上游逐层改起</text>
+    <text x="20" y="50" font-family="'SF Mono', Menlo, monospace" font-size="11.5" fill="#B8422A">rewriting</text>
+  </g>
+
+  <!-- Region 1: 5 Writing Stages -->
+  <rect x="40" y="180" width="880" height="128" rx="12" fill="#EEF3F8" stroke="#C7D6E6" stroke-width="1.2"/>
+  <text x="58" y="204" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="12" font-weight="600" fill="#214E78">创作阶段 · 按顺序推进，关键节点由人确认</text>
+
+  <!-- 5 Stage Cards (w=160, gap=12, total=848, start x=56) -->
+  <g transform="translate(56, 218)">
+    <rect width="160" height="74" rx="8" fill="#FFFFFF" stroke="#C7D6E6" stroke-width="1.2"/>
+    <text x="14" y="26" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1F1E1B">定锚 · 读者与论点</text>
+    <text x="14" y="45" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="11" fill="#635E54">收敛缺口与个人素材</text>
+    <text x="14" y="63" font-family="'SF Mono', Menlo, monospace" font-size="10.5" fill="#214E78">anchoring</text>
+  </g>
+  <g transform="translate(228, 218)">
+    <rect width="160" height="74" rx="8" fill="#FFFFFF" stroke="#C7D6E6" stroke-width="1.2"/>
+    <text x="14" y="26" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1F1E1B">立骨 · 叙事骨架</text>
+    <text x="14" y="45" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="11" fill="#635E54">推进链与大纲审阅</text>
+    <text x="14" y="63" font-family="'SF Mono', Menlo, monospace" font-size="10.5" fill="#214E78">outlining</text>
+  </g>
+  <g transform="translate(400, 218)">
+    <rect width="160" height="74" rx="8" fill="#FFFFFF" stroke="#214E78" stroke-width="1.6"/>
+    <text x="14" y="26" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="14" font-weight="700" fill="#163554">落笔 · 人主写</text>
+    <text x="14" y="45" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="11" fill="#214E78">手写口述 · 禁止代写</text>
+    <text x="14" y="63" font-family="'SF Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#214E78">drafting</text>
+  </g>
+  <g transform="translate(572, 218)">
+    <rect width="160" height="74" rx="8" fill="#FFFFFF" stroke="#C7D6E6" stroke-width="1.2"/>
+    <text x="14" y="26" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1F1E1B">审阅 · 双冷读</text>
+    <text x="14" y="45" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="11" fill="#635E54">结构逻辑 + 表达人味</text>
+    <text x="14" y="63" font-family="'SF Mono', Menlo, monospace" font-size="10.5" fill="#214E78">editorial-review</text>
+  </g>
+  <g transform="translate(744, 218)">
+    <rect width="160" height="74" rx="8" fill="#FFFFFF" stroke="#C7D6E6" stroke-width="1.2"/>
+    <text x="14" y="26" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1F1E1B">沉淀 · 素材入库</text>
+    <text x="14" y="45" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="11" fill="#635E54">出处、案例与误区</text>
+    <text x="14" y="63" font-family="'SF Mono', Menlo, monospace" font-size="10.5" fill="#214E78">material-bank</text>
+  </g>
+
+  <!-- Region 2: Standalone Method Skills -->
+  <rect x="40" y="328" width="880" height="128" rx="12" fill="#FBF9F4" stroke="#E2DDD2" stroke-width="1.2"/>
+  <text x="58" y="352" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="12" font-weight="600" fill="#635E54">独立方法 · 不依赖 .vero/ 目录，脱离主流程随时单用（editorial-review 亦可单用）</text>
+
+  <!-- 4 Method Cards (w=202, gap=13.3, start x=56) -->
+  <g transform="translate(56, 366)">
+    <rect width="202" height="74" rx="8" fill="#FFFFFF" stroke="#DDD8CC" stroke-width="1.2"/>
+    <text x="14" y="26" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1F1E1B">子代理委派</text>
+    <text x="14" y="45" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="11" fill="#635E54">隔离上下文与冷读契约</text>
+    <text x="14" y="63" font-family="'SF Mono', Menlo, monospace" font-size="10.5" fill="#635E54">dispatching-subagents</text>
+  </g>
+  <g transform="translate(271, 366)">
+    <rect width="202" height="74" rx="8" fill="#FFFFFF" stroke="#DDD8CC" stroke-width="1.2"/>
+    <text x="14" y="26" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1F1E1B">事实与出处查证</text>
+    <text x="14" y="45" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="11" fill="#635E54">消灭无来源的「研究表明」</text>
+    <text x="14" y="63" font-family="'SF Mono', Menlo, monospace" font-size="10.5" fill="#635E54">fact-checking</text>
+  </g>
+  <g transform="translate(487, 366)">
+    <rect width="202" height="74" rx="8" fill="#FFFFFF" stroke="#DDD8CC" stroke-width="1.2"/>
+    <text x="14" y="26" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1F1E1B">口述稿轻度整理</text>
+    <text x="14" y="45" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="11" fill="#635E54">只去口癖顺标点，保留语感</text>
+    <text x="14" y="63" font-family="'SF Mono', Menlo, monospace" font-size="10.5" fill="#635E54">voice-cleanup</text>
+  </g>
+  <g transform="translate(702, 366)">
+    <rect width="202" height="74" rx="8" fill="#FFFFFF" stroke="#DDD8CC" stroke-width="1.2"/>
+    <text x="14" y="26" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1F1E1B">轻量去 AI 味体检</text>
+    <text x="14" y="45" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="11" fill="#635E54">扫 AI 句式、空洞词与伪因果</text>
+    <text x="14" y="63" font-family="'SF Mono', Menlo, monospace" font-size="10.5" fill="#635E54">anti-slop-scan</text>
+  </g>
+</svg>

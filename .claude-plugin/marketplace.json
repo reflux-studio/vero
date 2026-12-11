@@ -1,0 +1,15 @@
+{
+  "name": "vero",
+  "owner": {
+    "name": "Xav1erSue"
+  },
+  "plugins": [
+    {
+      "name": "vero",
+      "displayName": "Vero",
+      "source": ".",
+      "category": "productivity",
+      "description": "面向创作者的分阶段写作工作流技能：人主导观点、经历与声音，AI 负责定锚、查证、结构推演与独立上下文冷读审阅。"
+    }
+  ]
+}

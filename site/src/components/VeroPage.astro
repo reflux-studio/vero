@@ -1,0 +1,229 @@
+---
+import '../styles/editorial.css'
+import ColdReadWall from './ColdReadWall'
+import EditorialFolio from './EditorialFolio'
+import ProofingDesk from './ProofingDesk'
+import { InstallPanel, StandaloneTools } from './ToolboxAndInstall'
+import { content, REPO_URL, SKILLS_BASE, type Locale } from '../i18n/content'
+
+interface Props {
+  lang: Locale
+}
+
+const { lang } = Astro.props
+const t = content[lang]
+const base = import.meta.env.BASE_URL.endsWith('/')
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`
+const zhHref = base
+const enHref = `${base}en/`
+const ribbonStages = t.folioStages.map((s) => ({ skill: s.skill, name: s.name }))
+---
+
+<!doctype html>
+<html lang={t.meta.htmlLang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{t.meta.title}</title>
+    <meta name="description" content={t.meta.description} />
+    <link rel="icon" type="image/svg+xml" href={`${base}favicon.svg`} />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">{t.skip}</a>
+
+    <header class="masthead">
+      <div class="masthead-inner">
+        <a class="brand" href={lang === 'zh' ? zhHref : enHref}>
+          <img src={`${base}favicon.svg`} width="28" height="28" alt="" aria-hidden="true" />
+          <span class="brand-word">Vero</span>
+          <span class="brand-issue">{t.issueTag}</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary">
+          {t.nav.map(([id, label]) => (
+            <a href={`#${id}`}>{label}</a>
+          ))}
+        </nav>
+
+        <div class="nav-actions">
+          <div class="lang-switch" aria-label="Language">
+            <a href={zhHref} aria-current={lang === 'zh' ? 'page' : undefined}>中</a>
+            <a href={enHref} aria-current={lang === 'en' ? 'page' : undefined}>EN</a>
+          </div>
+          <a class="gh-pill" href={REPO_URL} target="_blank" rel="noopener">
+            <span>GitHub</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero-editorial">
+        <div class="container">
+          <div class="hero-top">
+            <div class="hero-meta">
+              <b>{t.heroBadge}</b>
+              <span aria-hidden="true">·</span>
+              <span>{t.heroSubBadge}</span>
+            </div>
+            <h1>
+              {t.heroTitlePrefix}<em>{t.heroTitleEmphasis}</em>{t.heroTitleSuffix}
+            </h1>
+            <p class="hero-lead">{t.heroLead}</p>
+            <div class="hero-cta">
+              <a class="btn-primary" href="#setup">{t.ctaStart}</a>
+              <a class="btn-outline" href={REPO_URL} target="_blank" rel="noopener">
+                {t.ctaRepo} ↗
+              </a>
+            </div>
+          </div>
+
+          <ProofingDesk client:load lang={lang} t={t} />
+        </div>
+      </section>
+
+      <section class="chapter" id="rulers">
+        <div class="container">
+          <div class="chapter-head">
+            <span class="eyebrow">{t.rulersEyebrow}</span>
+            <h2>{t.rulersTitle}</h2>
+            <p>{t.rulersLead}</p>
+          </div>
+          <div class="rulers-grid">
+            {t.rulers.map((r) => (
+              <article class={`ruler-card${r.highlight ? ' yours' : ''}`}>
+                <div class="ruler-num">
+                  <span>{r.num}</span>
+                  <span class="ruler-badge">{r.badge}</span>
+                </div>
+                <h3>{r.title}</h3>
+                <p>{r.desc}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter tinted" id="folio">
+        <div class="container">
+          <div class="chapter-head">
+            <span class="eyebrow">{t.folioEyebrow}</span>
+            <h2>{t.folioTitle}</h2>
+            <p>{t.folioLead}</p>
+          </div>
+          <EditorialFolio client:load t={t} />
+        </div>
+      </section>
+
+      <section class="chapter" id="cold-read">
+        <div class="container">
+          <div class="chapter-head">
+            <span class="eyebrow">{t.coldEyebrow}</span>
+            <h2>{t.coldTitle}</h2>
+            <p>{t.coldLead}</p>
+          </div>
+          <ColdReadWall t={t} />
+        </div>
+      </section>
+
+      <section class="chapter tinted" id="principles">
+        <div class="container">
+          <div class="chapter-head">
+            <span class="eyebrow">{t.principlesEyebrow}</span>
+            <h2>{t.principlesTitle}</h2>
+          </div>
+          <div class="principles-list">
+            {t.principles.map((p) => (
+              <article class="principle-row">
+                <i>{p.num}</i>
+                <div>
+                  <h3>{p.title}</h3>
+                  <p>{p.desc}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="tools">
+        <div class="container">
+          <div class="chapter-head">
+            <span class="eyebrow">{t.toolsEyebrow}</span>
+            <h2>{t.toolsTitle}</h2>
+            <p>{t.toolsLead}</p>
+          </div>
+
+          <div class="ribbon">
+            <a class="ribbon-pill entry" href={`${SKILLS_BASE}using-vero/SKILL.md`} target="_blank" rel="noopener">
+              {t.ribbonEntry}
+            </a>
+            {ribbonStages.map((s) => (
+              <>
+                <span class="ribbon-arrow" aria-hidden="true">→</span>
+                <a class="ribbon-pill" href={`${SKILLS_BASE}${s.skill}/SKILL.md`} target="_blank" rel="noopener">
+                  {s.skill}
+                </a>
+              </>
+            ))}
+            <span class="ribbon-arrow" aria-hidden="true">↺</span>
+            <a class="ribbon-pill" href={`${SKILLS_BASE}rewriting/SKILL.md`} target="_blank" rel="noopener">
+              {t.ribbonRewrite}
+            </a>
+          </div>
+
+          <StandaloneTools client:load t={t} />
+        </div>
+      </section>
+
+      <section class="chapter tinted" id="setup">
+        <div class="container">
+          <div class="chapter-head">
+            <span class="eyebrow">{t.setupEyebrow}</span>
+            <h2>{t.setupTitle}</h2>
+          </div>
+
+          <div class="setup-grid">
+            <InstallPanel client:load t={t} />
+
+            <aside class="cabinet-box">
+              <div class="box-head">
+                <h3>{t.cabinetTitle}</h3>
+              </div>
+              <ul class="cabinet-list">
+                {t.cabinetItems.map(([path, desc]) => (
+                  <li>
+                    <code>{path}</code>
+                    <span>{desc}</span>
+                  </li>
+                ))}
+              </ul>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="colophon">
+      <div class="container">
+        <div class="colophon-inner">
+          <p class="colophon-quote">“{t.colophonQuote}”</p>
+          <a class="gh-pill" href={REPO_URL} target="_blank" rel="noopener">
+            <span>{t.colophonCta}</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <div class="colophon-meta">
+          <span>Vero · MIT License · {t.issueTag}</span>
+          <div class="colophon-links">
+            <a href={zhHref}>中文</a>
+            <a href={enHref}>English</a>
+            <a href={REPO_URL} target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

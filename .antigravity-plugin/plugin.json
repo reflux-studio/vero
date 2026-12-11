@@ -1,0 +1,15 @@
+{
+  "name": "vero",
+  "displayName": "Vero",
+  "version": "0.1.0",
+  "description": "面向创作者的分阶段写作工作流技能：人主导观点、经历与声音，AI 负责定锚、查证、结构推演与独立上下文冷读审阅。",
+  "author": {
+    "name": "Xav1erSue"
+  },
+  "logo": "assets/vero-icon.png",
+  "suggestedPrompts": [
+    "用 Vero 开始这篇新文章，先和我定锚读者、认知缺口、核心论点和个人素材。",
+    "用 editorial-review 派两名独立审阅者分别从结构逻辑和表达人味冷读审稿。",
+    "用 voice-cleanup 轻度整理这段语音口述稿，只去口癖、顺标点，保留我的说话节奏。"
+  ]
+}

@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#7A7468"/>
+    </marker>
+    <marker id="arrow-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#214E78"/>
+    </marker>
+    <marker id="arrow-loop" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B8422A"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="0" y="0" width="960" height="400" rx="14" fill="#F7F5EE"/>
+  <rect x="0.75" y="0.75" width="958.5" height="398.5" rx="13.5" fill="none" stroke="#E2DDD2" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="40" y="42" font-family="'SF Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#214E78">VERO WORKFLOW</text>
+  <text x="40" y="68" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="20" font-weight="600" fill="#1F1E1B">五阶段写作工作流：人出泥坯，AI 做支架与冷读质检</text>
+
+  <!-- Legend -->
+  <g transform="translate(650, 48)">
+    <rect x="0" y="0" width="12" height="12" rx="3" fill="#EEF3F8" stroke="#214E78" stroke-width="1.4"/>
+    <text x="18" y="10" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="12" fill="#4A463E">人主导核心</text>
+    <rect x="96" y="0" width="12" height="12" rx="3" fill="#FFFFFF" stroke="#D8D2C5" stroke-width="1.4"/>
+    <text x="114" y="10" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="12" fill="#4A463E">人机协作</text>
+    <line x1="180" y1="6" x2="202" y2="6" stroke="#B8422A" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <text x="208" y="10" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="12" fill="#4A463E">上游重构</text>
+  </g>
+
+  <!-- Stage 1: Anchoring -->
+  <g transform="translate(40, 108)">
+    <rect width="160" height="178" rx="10" fill="#FFFFFF" stroke="#DDD8CC" stroke-width="1.2"/>
+    <text x="16" y="26" font-family="'SF Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#8C867B">01</text>
+    <text x="144" y="26" text-anchor="end" font-family="'SF Mono', Menlo, monospace" font-size="10.5" fill="#214E78">anchoring</text>
+    <text x="16" y="54" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="16" font-weight="600" fill="#1F1E1B">定锚</text>
+    <line x1="16" y1="68" x2="144" y2="68" stroke="#EFECE4" stroke-width="1"/>
+    <text x="16" y="90" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="12" fill="#4A463E">· 唯一具体读者</text>
+    <text x="16" y="110" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="12" fill="#4A463E">· 认知缺口与论点</text>
+    <text x="16" y="130" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="12" fill="#4A463E">· 个人独有素材</text>
+    <rect x="16" y="146" width="128" height="22" rx="5" fill="#F4F1E8"/>
+    <text x="80" y="161" text-anchor="middle" font-family="'SF Mono', Menlo, monospace" font-size="11" fill="#5A554B">brief.md</text>
+  </g>
+
+  <!-- Arrow 1->2 -->
+  <line x1="200" y1="197" x2="218" y2="197" stroke="#7A7468" stroke-width="1.4" marker-end="url(#arrow)"/>
+
+  <!-- Stage 2: Outlining -->
+  <g transform="translate(220, 108)">
+    <rect width="160" height="178" rx="10" fill="#FFFFFF" stroke="#DDD8CC" stroke-width="1.2"/>
+    <text x="16" y="26" font-family="'SF Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#8C867B">02</text>
+    <text x="144" y="26" text-anchor="end" font-family="'SF Mono', Menlo, monospace" font-size="10.5" fill="#214E78">outlining</text>
+    <text x="16" y="54" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="16" font-weight="600" fill="#1F1E1B">立骨</text>
+    <line x1="16" y1="68" x2="144" y2="68" stroke="#EFECE4" stroke-width="1"/>
+    <text x="16" y="90" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="12" fill="#4A463E">· 开头钩子与落点</text>
+    <text x="16" y="110" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="12" fill="#4A463E">· 段间推进链</text>
+    <text x="16" y="130" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="12" fill="#4A463E">· 独立大纲审阅</text>
+    <rect x="16" y="146" width="128" height="22" rx="5" fill="#F4F1E8"/>
+    <text x="80" y="161" text-anchor="middle" font-family="'SF Mono', Menlo, monospace" font-size="11" fill="#5A554B">outline.md</text>
+  </g>
+
+  <!-- Arrow 2->3 -->
+  <line x1="380" y1="197" x2="398" y2="197" stroke="#214E78" stroke-width="1.5" marker-end="url(#arrow-accent)"/>
+
+  <!-- Stage 3: Drafting (Human-Led Highlight) -->
+  <g transform="translate(400, 108)">
+    <rect width="160" height="178" rx="10" fill="#EEF3F8" stroke="#214E78" stroke-width="1.6"/>
+    <text x="16" y="26" font-family="'SF Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#214E78">03</text>
+    <text x="144" y="26" text-anchor="end" font-family="'SF Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#214E78">drafting</text>
+    <text x="16" y="54" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="16" font-weight="700" fill="#163554">落笔 · 人主写</text>
+    <line x1="16" y1="68" x2="144" y2="68" stroke="#C7D6E6" stroke-width="1"/>
+    <text x="16" y="90" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="12" fill="#1E3A56">· 手写或语音口述</text>
+    <text x="16" y="110" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="12" fill="#1E3A56">· AI 仅做口述整理</text>
+    <text x="16" y="130" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="12" fill="#1E3A56">· 严禁全篇代写</text>
+    <rect x="16" y="146" width="128" height="22" rx="5" fill="#DCE7F2"/>
+    <text x="80" y="161" text-anchor="middle" font-family="'SF Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#1A3E61">draft.md</text>
+  </g>
+
+  <!-- Arrow 3->4 -->
+  <line x1="560" y1="197" x2="578" y2="197" stroke="#214E78" stroke-width="1.5" marker-end="url(#arrow-accent)"/>
+
+  <!-- Stage 4: Editorial Review -->
+  <g transform="translate(580, 108)">
+    <rect width="160" height="178" rx="10" fill="#FFFFFF" stroke="#DDD8CC" stroke-width="1.2"/>
+    <text x="16" y="26" font-family="'SF Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#8C867B">04</text>
+    <text x="144" y="26" text-anchor="end" font-family="'SF Mono', Menlo, monospace" font-size="10.5" fill="#214E78">editorial-review</text>
+    <text x="16" y="54" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="16" font-weight="600" fill="#1F1E1B">冷读审阅</text>
+    <line x1="16" y1="68" x2="144" y2="68" stroke="#EFECE4" stroke-width="1"/>
+    <text x="16" y="90" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="12" fill="#4A463E">· 双独立子代理冷读</text>
+    <text x="16" y="110" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="12" fill="#4A463E">· 反平滑原则核实</text>
+    <text x="16" y="130" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="12" fill="#4A463E">· 大声朗读定稿</text>
+    <rect x="16" y="146" width="128" height="22" rx="5" fill="#F4F1E8"/>
+    <text x="80" y="161" text-anchor="middle" font-family="'SF Mono', Menlo, monospace" font-size="11" fill="#5A554B">reviews/ · final.md</text>
+  </g>
+
+  <!-- Arrow 4->5 -->
+  <line x1="740" y1="197" x2="758" y2="197" stroke="#7A7468" stroke-width="1.4" marker-end="url(#arrow)"/>
+
+  <!-- Stage 5: Material Bank -->
+  <g transform="translate(760, 108)">
+    <rect width="160" height="178" rx="10" fill="#FFFFFF" stroke="#DDD8CC" stroke-width="1.2"/>
+    <text x="16" y="26" font-family="'SF Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#8C867B">05</text>
+    <text x="144" y="26" text-anchor="end" font-family="'SF Mono', Menlo, monospace" font-size="10.5" fill="#214E78">material-bank</text>
+    <text x="16" y="54" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="16" font-weight="600" fill="#1F1E1B">素材沉淀</text>
+    <line x1="16" y1="68" x2="144" y2="68" stroke="#EFECE4" stroke-width="1"/>
+    <text x="16" y="90" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="12" fill="#4A463E">· 核实过的出处</text>
+    <text x="16" y="110" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="12" fill="#4A463E">· 割爱案例与类比</text>
+    <text x="16" y="130" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="12" fill="#4A463E">· 归档文章目录</text>
+    <rect x="16" y="146" width="128" height="22" rx="5" fill="#F4F1E8"/>
+    <text x="80" y="161" text-anchor="middle" font-family="'SF Mono', Menlo, monospace" font-size="11" fill="#5A554B">materials/</text>
+  </g>
+
+  <!-- Gate annotations above stage connectors -->
+  <text x="210" y="97" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="10.5" fill="#7A7468">确认定锚</text>
+  <text x="390" y="97" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="10.5" fill="#214E78">批准骨架</text>
+  <text x="570" y="97" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="10.5" fill="#214E78">初稿就绪</text>
+  <text x="750" y="97" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="10.5" fill="#7A7468">定稿发布</text>
+
+  <!-- Bottom Rewriting Feedback Loop -->
+  <path d="M 660 286 L 660 338 Q 660 348 650 348 L 130 348 Q 120 348 120 338 L 120 290" fill="none" stroke="#B8422A" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#arrow-loop)"/>
+  <line x1="300" y1="348" x2="300" y2="290" stroke="#B8422A" stroke-width="1.3" stroke-dasharray="4 4" marker-end="url(#arrow-loop)"/>
+  <line x1="480" y1="348" x2="480" y2="290" stroke="#B8422A" stroke-width="1.3" stroke-dasharray="4 4" marker-end="url(#arrow-loop)"/>
+
+  <!-- Rewriting Pill -->
+  <rect x="242" y="333" width="476" height="30" rx="15" fill="#FBF2EF" stroke="#E4C1B8" stroke-width="1.2"/>
+  <text x="480" y="352" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="12" fill="#9A3420">
+    <tspan font-family="'SF Mono', Menlo, monospace" font-weight="600">rewriting</tspan> 按需从最上游重构：动骨架、砍水话、补回生命力（全篇水话则回定锚）
+  </text>
+</svg>

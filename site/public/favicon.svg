@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="14" fill="#F5F3EC"/>
+  <defs>
+    <clipPath id="vero-v-shape">
+      <polygon points="13,12 23,12 32,33 41,12 51,12 32,52"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#vero-v-shape)">
+    <rect x="0" y="0" width="64" height="41.5" fill="#22201E"/>
+    <rect x="0" y="41.5" width="64" height="14" fill="#1C5482"/>
+  </g>
+  <circle cx="32" cy="32" r="2.8" fill="#F5F3EC"/>
+  <rect x="31.4" y="32" width="1.2" height="22" fill="#F5F3EC"/>
+</svg>

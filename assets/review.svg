@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 410" width="960" height="410">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#7A7468"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#214E78"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B8422A"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="0" y="0" width="960" height="410" rx="14" fill="#F7F5EE"/>
+  <rect x="0.75" y="0.75" width="958.5" height="408.5" rx="13.5" fill="none" stroke="#E2DDD2" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="40" y="42" font-family="'SF Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#214E78">EDITORIAL REVIEW</text>
+  <text x="40" y="68" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="20" font-weight="600" fill="#1F1E1B">双视角独立冷读审阅：隔离上下文，拒绝把人味磨平</text>
+
+  <!-- Input Card -->
+  <g transform="translate(40, 152)">
+    <rect width="152" height="118" rx="10" fill="#FFFFFF" stroke="#DDD8CC" stroke-width="1.3"/>
+    <text x="16" y="28" font-family="'SF Mono', Menlo, monospace" font-size="10.5" fill="#8C867B">INPUT</text>
+    <text x="16" y="54" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="15" font-weight="600" fill="#1F1E1B">送审材料</text>
+    <text x="16" y="76" font-family="'SF Mono', Menlo, monospace" font-size="11" fill="#214E78">brief.md + draft.md</text>
+    <text x="16" y="98" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="11.5" fill="#635E54">剥离构思聊天记录</text>
+  </g>
+
+  <!-- Split Connectors -->
+  <path d="M 192 211 L 216 211 L 216 148 L 243 148" fill="none" stroke="#7A7468" stroke-width="1.4" marker-end="url(#arr)"/>
+  <path d="M 192 211 L 216 211 L 216 278 L 243 278" fill="none" stroke="#7A7468" stroke-width="1.4" marker-end="url(#arr)"/>
+
+  <!-- Cold-Read Isolation Enclosure -->
+  <rect x="236" y="88" width="286" height="252" rx="12" fill="#F1EFE7" stroke="#D8D2C5" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="252" y="108" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="11" font-weight="600" fill="#635E54">独立上下文并行冷读（只读不写）</text>
+
+  <!-- Reviewer A -->
+  <g transform="translate(250, 120)">
+    <rect width="258" height="100" rx="9" fill="#FFFFFF" stroke="#D8D2C5" stroke-width="1.2"/>
+    <rect x="0" y="0" width="5" height="100" rx="2.5" fill="#214E78"/>
+    <text x="18" y="24" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="13.5" font-weight="600" fill="#1F1E1B">审阅者 A · 结构与读者视角</text>
+    <text x="18" y="44" font-family="'SF Mono', Menlo, monospace" font-size="10.5" fill="#214E78">仅看 brief.md + draft.md</text>
+    <text x="18" y="66" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="11.5" fill="#4A463E">· 唯一论点聚焦 · 复制粘贴查水话</text>
+    <text x="18" y="84" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="11.5" fill="#4A463E">· 段间推进链 · 并排短句伪因果</text>
+  </g>
+
+  <!-- Reviewer B -->
+  <g transform="translate(250, 228)">
+    <rect width="258" height="100" rx="9" fill="#FFFFFF" stroke="#D8D2C5" stroke-width="1.2"/>
+    <rect x="0" y="0" width="5" height="100" rx="2.5" fill="#9A6B2F"/>
+    <text x="18" y="24" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="13.5" font-weight="600" fill="#1F1E1B">审阅者 B · 表达与人味视角</text>
+    <text x="18" y="44" font-family="'SF Mono', Menlo, monospace" font-size="10.5" fill="#9A6B2F">仅看 draft.md（零背景冷读）</text>
+    <text x="18" y="66" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="11.5" fill="#4A463E">· 可验证出处 · AI 味句式与空洞词</text>
+    <text x="18" y="84" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="11.5" fill="#4A463E">· 立场是否骑墙 · 午餐口语测试</text>
+  </g>
+
+  <!-- Converge Connectors -->
+  <path d="M 508 170 L 538 170 L 538 211 L 560 211" fill="none" stroke="#7A7468" stroke-width="1.4" marker-end="url(#arr)"/>
+  <path d="M 508 278 L 538 278 L 538 211 L 560 211" fill="none" stroke="#7A7468" stroke-width="1.4"/>
+
+  <!-- Gate: Receiving Review -->
+  <g transform="translate(564, 130)">
+    <rect width="184" height="162" rx="10" fill="#FAF6EE" stroke="#C8A262" stroke-width="1.4"/>
+    <text x="16" y="26" font-family="'SF Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#9A6B2F">receiving-review</text>
+    <text x="16" y="50" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="15" font-weight="600" fill="#1F1E1B">核实与反平滑门禁</text>
+    <line x1="16" y1="64" x2="168" y2="64" stroke="#E8DEC9" stroke-width="1"/>
+    <text x="16" y="86" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="11.5" fill="#4A463E">· P0 必改 · P1 默认 · P2 可选</text>
+    <text x="16" y="108" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#8C591E">拒绝三类过度平滑：</text>
+    <text x="16" y="128" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="11" fill="#5A4B38">口语公文化 / 误杀好类比</text>
+    <text x="16" y="146" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="11" fill="#5A4B38">删光坦诚存疑</text>
+  </g>
+
+  <!-- Arrow Gate -> Final -->
+  <line x1="748" y1="211" x2="784" y2="211" stroke="#214E78" stroke-width="1.5" marker-end="url(#arr-green)"/>
+  <text x="767" y="201" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="10.5" fill="#214E78">无 P0</text>
+
+  <!-- Output Card: Read Aloud & Final -->
+  <g transform="translate(788, 152)">
+    <rect width="132" height="118" rx="10" fill="#EEF3F8" stroke="#214E78" stroke-width="1.5"/>
+    <text x="16" y="28" font-family="'SF Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#214E78">FINAL</text>
+    <text x="16" y="54" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="15" font-weight="700" fill="#163554">朗读定稿</text>
+    <text x="16" y="76" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="11.5" fill="#1E3A56">大声通读抓卡顿</text>
+    <rect x="16" y="88" width="100" height="20" rx="4" fill="#DCE7F2"/>
+    <text x="66" y="102" text-anchor="middle" font-family="'SF Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#1A3E61">final.md</text>
+  </g>
+
+  <!-- P0 Rewriting Loop -->
+  <path d="M 656 292 L 656 364 Q 656 374 646 374 L 126 374 Q 116 374 116 364 L 116 274" fill="none" stroke="#B8422A" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#arr-red)"/>
+  <rect x="236" y="359" width="320" height="28" rx="14" fill="#FBF2EF" stroke="#E4C1B8" stroke-width="1.2"/>
+  <text x="396" y="377" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="11.5" fill="#9A3420">有属实 P0 → rewriting 重构并交回原方向复核</text>
+</svg>

@@ -1,0 +1,40 @@
+{
+  "name": "vero",
+  "version": "0.1.0",
+  "description": "面向创作者的分阶段写作工作流技能：人主导观点、经历与声音，AI 负责定锚、查证、结构推演与独立上下文冷读审阅。",
+  "author": {
+    "name": "Xav1erSue"
+  },
+  "keywords": [
+    "writing",
+    "editing",
+    "editorial-review",
+    "fact-checking",
+    "voice",
+    "anti-slop",
+    "workflow"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Vero",
+    "shortDescription": "人主导观点与声音，AI 查证定锚并做双视角冷读审阅",
+    "longDescription": "动笔前先定锚唯一具体读者、认知缺口、可反驳的核心论点与个人素材，再编排段段相扣的叙事骨架。落笔由你手写或语音口述，AI 只做支架、查证和轻度口述整理，绝不越俎代庖整篇代写。成稿后并行派两名独立上下文审阅者分别从结构逻辑与表达人味冷读审稿，重构时拒绝把鲜活的个人表达磨平。定稿后将核实过的出处与案例沉淀进长期素材库。",
+    "developerName": "Xav1erSue",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "用 Vero 开始这篇新文章，先和我定锚读者、认知缺口、核心论点和个人素材。",
+      "用 anchoring 帮我把这篇文章的主题收窄成一个可反驳的核心论点。",
+      "用 outlining 基于 brief.md 搭出段段相扣的叙事骨架，并做独立审阅。",
+      "用 voice-cleanup 轻度整理这段语音口述稿，只去口癖、顺标点，保留我的说话节奏。",
+      "用 editorial-review 派两名独立审阅者分别从结构逻辑和表达人味冷读审稿。",
+      "用 anti-slop-scan 扫一遍这篇草稿里的 AI 味句式、空洞形容词和伪因果短句。",
+      "用 fact-checking 核实这篇草稿里所有数据、引述和模糊出处的说法。"
+    ]
+  },
+  "icon": "./assets/vero-icon.png"
+}
